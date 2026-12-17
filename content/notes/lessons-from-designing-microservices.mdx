@@ -1,0 +1,14 @@
+---
+title: "Lessons from designing microservices"
+summary: "Trade-offs around service boundaries, transactional outboxes, idempotency, and observability from architecting spotQ across six independent services."
+topic: "Distributed Systems"
+status: "draft"
+---
+
+> **Editorial Draft** — This note is currently being structured from engineering observations gathered while building spotQ.
+
+### Working Outline
+
+1. **Why six services was an intentional learning constraint** — separating Auth/Tenant, Restaurant/Table, Queue, Notification, Billing, and Analytics forced explicit contracts.
+2. **Dual-writes & the Transactional Outbox** — why publishing to RabbitMQ directly inside an HTTP handler fails under partial outages.
+3. **Observability as a first-class feature** — tying Envoy ingress, gRPC hops, and RabbitMQ consumers together with Prometheus, Grafana, Loki, and Tempo.

@@ -1,0 +1,14 @@
+---
+title: "Why AI-generated code still needs security validation"
+summary: "Notes on the gap between rapid AI-assisted feature generation and application security — and the motivation behind building STAB."
+topic: "Application Security"
+status: "draft"
+---
+
+> **Editorial Draft** — Working notes from researching and designing STAB.
+
+### Working Outline
+
+1. **Speed vs. verification** — AI-assisted and vibe-coding workflows compress UI and endpoint creation from days to hours, often skipping threat modeling.
+2. **Where subtle flaws hide** — broken object-level authorization (BOLA), permissive CORS, leaked credentials, and unvalidated state transitions.
+3. **Guardrails for autonomous security agents** — why ownership verification, staging-only scope, non-destructive defaults, and human-reviewed PRs are non-negotiable.

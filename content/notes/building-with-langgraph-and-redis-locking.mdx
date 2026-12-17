@@ -1,0 +1,14 @@
+---
+title: "Building with LangGraph & Redis distributed locking"
+summary: "Combining stateful AI conversational discovery (LangGraph + Pinecone) with classical inventory guarantees (Redis locks + MongoDB ACID transactions) in 11Jersey.shop."
+topic: "AI Engineering"
+status: "draft"
+---
+
+> **Editorial Draft** — Working notes from building conversational commerce on 11Jersey.shop.
+
+### Working Outline
+
+1. **Why a state graph beats a single prompt** — structuring intent parsing, Pinecone retrieval, and live stock filtering.
+2. **Bridging AI discovery and checkout** — ensuring recommendations stay grounded in real inventory.
+3. **Preventing overselling** — pairing Redis distributed locks with MongoDB multi-document ACID transactions.
