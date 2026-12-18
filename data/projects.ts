@@ -45,11 +45,11 @@ export interface ProjectCaseStudy {
     imageUrl?: string;
     imageAlt?: string;
     diagramType:
-      | "spotq-microservices"
-      | "stab-pipeline"
-      | "jersey-rag"
-      | "heropass-flow"
-      | "parkplus-exploration";
+    | "spotq-microservices"
+    | "stab-pipeline"
+    | "jersey-rag"
+    | "heropass-flow"
+    | "parkplus-exploration";
   };
   technologyChoices: {
     name: string;
@@ -316,7 +316,7 @@ export const projects: Project[] = [
     accentColor: "#F97316",
     themeVariant: "dark",
     links: {
-      github: "https://github.com/Ajex-Joshy/stab",
+      github: "https://github.com/Ajex-Joshy/Stab",
       live: "https://stab.ajexjoshy.com",
     },
     caseStudy: {
